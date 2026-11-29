@@ -1081,3 +1081,4 @@ PID    | Product name
 0x8430 | Unexpected Maker - FeatherS31[D] - Arduino
 0x8431 | Unexpected Maker - FeatherS31[D] - CircuitPython
 0x8432 | Unexpected Maker - FeatherS31[D] - UF2 Bootloader
+0x8433 | Chongqing WACEEN Technology Group Co., Ltd. - wirelessDAPLink CMSIS-DAP debug probe + USB-serial
