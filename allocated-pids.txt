@@ -1088,3 +1088,4 @@ PID    | Product name
 0x8437 | HW Designs - Crescent City - UF2 Bootloader
 0x8438 | Chongqing WACEEN Technology Group Co., Ltd. - WaceenToken USB security token
 0x8439 | Z2Labs - Ionos SDR
+0x843A | 21 Fruits - Wallet
