@@ -1083,3 +1083,6 @@ PID    | Product name
 0x8432 | Unexpected Maker - FeatherS31[D] - UF2 Bootloader
 0x8433 | Chongqing WACEEN Technology Group Co., Ltd. - wirelessDAPLink CMSIS-DAP debug probe + USB-serial
 0x8434 | Jody Ballew - SwapLink vehicle fan controller and dash data interface
+0x8435 | HW Designs - Crescent City - Arduino
+0x8436 | HW Designs - Crescent City - CircuitPython
+0x8437 | HW Designs - Crescent City - UF2 Bootloader
