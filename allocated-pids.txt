@@ -1089,3 +1089,6 @@ PID    | Product name
 0x8438 | Chongqing WACEEN Technology Group Co., Ltd. - WaceenToken USB security token
 0x8439 | Z2Labs - Ionos SDR
 0x843A | 21 Fruits - Wallet
+0x843B | Waveshare ESP32-P4-NANO - Arduino
+0x843C | Waveshare ESP32-P4-NANO - CircuitPython
+0x843D | Waveshare ESP32-P4-NANO - UF2 Bootloader
