@@ -1093,3 +1093,4 @@ PID    | Product name
 0x843C | Waveshare ESP32-P4-NANO - CircuitPython
 0x843D | Waveshare ESP32-P4-NANO - UF2 Bootloader
 0x843E | Muhammad Usama - Personal Deck
+0x843F | Kabaragoya - Rainbow Factory
