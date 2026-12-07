@@ -1094,3 +1094,4 @@ PID    | Product name
 0x843D | Waveshare ESP32-P4-NANO - UF2 Bootloader
 0x843E | Muhammad Usama - Personal Deck
 0x843F | Kabaragoya - Rainbow Factory
+0x8440 | TeTeHacko - XIAO Debug Mate open firmware (debug-mate-fw)
