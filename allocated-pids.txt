@@ -1095,3 +1095,5 @@ PID    | Product name
 0x843E | Muhammad Usama - Personal Deck
 0x843F | Kabaragoya - Rainbow Factory
 0x8440 | TeTeHacko - XIAO Debug Mate open firmware (debug-mate-fw)
+0x8441 | clLAB - Link
+0x8442 | clLAB - Link maintenance
