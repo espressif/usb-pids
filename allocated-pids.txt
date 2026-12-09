@@ -1097,3 +1097,4 @@ PID    | Product name
 0x8440 | TeTeHacko - XIAO Debug Mate open firmware (debug-mate-fw)
 0x8441 | clLAB - Link
 0x8442 | clLAB - Link maintenance
+0x8443 | Glydr Galactic Holdings Inc - Glydr™ XINPUT profile
