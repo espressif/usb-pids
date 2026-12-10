@@ -1103,3 +1103,4 @@ PID    | Product name
 0x8446 | WA4MCMkits - PSR-100 UDP Bridge
 0x8447 | OnSong LLC - AuxBox
 0x8448 | OnSong LLC - AuxBox (MIDI footswitch mode)
+0x8449 | RockViz Pty Ltd - Octoscan
