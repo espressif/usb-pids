@@ -1099,3 +1099,5 @@ PID    | Product name
 0x8442 | clLAB - Link maintenance
 0x8443 | Glydr Galactic Holdings Inc - Glydr™ XINPUT profile
 0x8444 | Semicon Media Pvt. Ltd. - SemLab AI Voice Module
+0x8445 | WA4MCMkits - PSR-100 Rotor MCU
+0x8446 | WA4MCMkits - PSR-100 UDP Bridge
