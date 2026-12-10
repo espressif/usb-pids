@@ -1101,3 +1101,5 @@ PID    | Product name
 0x8444 | Semicon Media Pvt. Ltd. - SemLab AI Voice Module
 0x8445 | WA4MCMkits - PSR-100 Rotor MCU
 0x8446 | WA4MCMkits - PSR-100 UDP Bridge
+0x8447 | OnSong LLC - AuxBox
+0x8448 | OnSong LLC - AuxBox (MIDI footswitch mode)
