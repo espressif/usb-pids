@@ -1107,3 +1107,4 @@ PID    | Product name
 0x844A | Dwengo vzw - Dwenguino v3 - UF2 Bootloader
 0x844B | Dwengo vzw - Dwenguino v3 - CircuitPython
 0x844C | OneKeyLeft - Security Key
+0x844D | Visual Touch - Dije Visual Touch
