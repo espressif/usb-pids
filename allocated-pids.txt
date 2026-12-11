@@ -1106,3 +1106,4 @@ PID    | Product name
 0x8449 | RockViz Pty Ltd - Octoscan
 0x844A | Dwengo vzw - Dwenguino v3 - UF2 Bootloader
 0x844B | Dwengo vzw - Dwenguino v3 - CircuitPython
+0x844C | OneKeyLeft - Security Key
