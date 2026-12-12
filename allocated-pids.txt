@@ -1109,3 +1109,4 @@ PID    | Product name
 0x844C | OneKeyLeft - Security Key
 0x844D | Visual Touch - Dije Visual Touch
 0x844E | Starpoint Labs - DSP Preamp
+0x844F | Mangrove - VoiceCampaign USB Audio Bridge
