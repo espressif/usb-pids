@@ -1110,3 +1110,4 @@ PID    | Product name
 0x844D | Visual Touch - Dije Visual Touch
 0x844E | Starpoint Labs - DSP Preamp
 0x844F | Mangrove - VoiceCampaign USB Audio Bridge
+0x8450 | Desk Genie - Desk Genie Desk Screen
