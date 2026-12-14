@@ -1112,3 +1112,4 @@ PID    | Product name
 0x844F | Mangrove - VoiceCampaign USB Audio Bridge
 0x8450 | Desk Genie - Desk Genie Desk Screen
 0x8451 | Rudra - MSDrop
+0x8452 | SafelightIO - Dongle
