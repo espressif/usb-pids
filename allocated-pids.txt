@@ -1113,3 +1113,4 @@ PID    | Product name
 0x8450 | Desk Genie - Desk Genie Desk Screen
 0x8451 | Rudra - MSDrop
 0x8452 | SafelightIO - Dongle
+0x8453 | PWNSware LLC - Hacksew Stick
