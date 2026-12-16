@@ -1114,3 +1114,4 @@ PID    | Product name
 0x8451 | Rudra - MSDrop
 0x8452 | SafelightIO - Dongle
 0x8453 | PWNSware LLC - Hacksew Stick
+0x8454 | Ikariya - Flight sim GNS replica
