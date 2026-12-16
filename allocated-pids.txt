@@ -1115,3 +1115,4 @@ PID    | Product name
 0x8452 | SafelightIO - Dongle
 0x8453 | PWNSware LLC - Hacksew Stick
 0x8454 | Ikariya - Flight sim GNS replica
+0x8455 | 汐擎拟真（武汉市）科技有限公司 - 鱼拽拽/TuggyFin
