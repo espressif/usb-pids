@@ -1119,3 +1119,5 @@ PID    | Product name
 0x8456 | Kai - MicBridge
 0x8457 | Schwifty - SchwiftyEx
 0x8458 | Schwifty - SchwiftyEa
+0x8459 | ByteZen - RTK
+0x845A | ByteZen - GNSS
