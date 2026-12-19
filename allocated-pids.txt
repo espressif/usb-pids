@@ -1122,3 +1122,8 @@ PID    | Product name
 0x8459 | ByteZen - RTK
 0x845A | ByteZen - GNSS
 0x845B | Pengy - Head Mouse
+0x845C | ACME Quiz Products - MatchMaker Interface
+0x845D | ACME Quiz Products - MatchMaker Interface BT
+0x845E | ACME Quiz Products - MatchMaker Console
+0x845F | ACME Quiz Products - MatchMaker Home
+0x8460 | ACME Quiz Products - MatchMaker AP
