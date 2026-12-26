@@ -1140,3 +1140,4 @@ PID    | Product name
 0x846B | Zero Gravity Technology - AIBoardPilot
 0x846C | Speed Turtle Engineering - Speed Turtle 4.0
 0x846D | Timk - PassKey Hardware Security Key
+0x846E | TechyPad - TechyPad
