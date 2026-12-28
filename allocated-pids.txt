@@ -1143,3 +1143,4 @@ PID    | Product name
 0x846E | TechyPad - TechyPad
 0x846F | CardTone - Link
 0x8470 | CardTone - One
+0x8471 | 3Dmechatronika - Airsoft Game Box - Coordinator Device
