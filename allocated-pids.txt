@@ -1147,3 +1147,4 @@ PID    | Product name
 0x8472 | Solid Science Plc. - Win monitor
 0x8473 | kabot.io - Robot Ethernet Interface
 0x8474 | Starpoint Labs - Hardware Controller
+0x8475 | Favilla Pty Ltd - Favilla KEY
