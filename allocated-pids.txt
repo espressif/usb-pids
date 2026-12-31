@@ -1149,3 +1149,4 @@ PID    | Product name
 0x8474 | Starpoint Labs - Hardware Controller
 0x8475 | Favilla Pty Ltd - Favilla KEY
 0x8476 | Traivimiya - Oruvelle Play Gradient
+0x8477 | Sexta Dimensión Software - pulsepay Reader
