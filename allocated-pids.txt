@@ -1152,3 +1152,5 @@ PID    | Product name
 0x8477 | Sexta Dimensión Software - pulsepay Reader
 0x8478 | Revvia - CAN Bridge
 0x8479 | Ege Robotics - EGEKEY
+0x847A | Waveshare ESP32-S3-RS485-CAN - CircuitPython
+0x847B | Waveshare ESP32-S3-RS485-CAN - UF2 Bootloader
